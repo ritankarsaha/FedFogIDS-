@@ -1,0 +1,19 @@
+dataset: bot_iot          # bot_iot | ton_iot | cicids_2018
+n_nodes: 5
+n_rounds: 30
+local_epochs: 5
+alpha: 0.5                # Dirichlet concentration for non-IID split
+epsilon: 1.0              # target total privacy budget
+delta: 1.0e-5
+clip_c: 1.0               # DP gradient clip threshold
+seed: 42
+val_fraction: 0.15
+test_fraction: 0.15
+early_stop_patience: 3
+epsilon_cap: null         # null = no cap beyond target epsilon
+output_dir: results/
+afso_population: 10
+afso_iterations: 10
+xgb_lr_range: [0.01, 0.3]
+xgb_depth_range: [3, 10]
+xgb_n_estimators_range: [50, 200]

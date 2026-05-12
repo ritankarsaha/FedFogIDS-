@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=42", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fedfogids"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26,<2.0",
+    "pandas>=2.2,<3.0",
+    "scipy>=1.13,<2.0",
+    "scikit-learn>=1.5,<2.0",
+    "xgboost>=2.1,<3.0",
+    "imbalanced-learn>=0.12,<1.0",
+    "matplotlib>=3.9,<4.0",
+    "seaborn>=0.13,<1.0",
+    "pyyaml>=6.0,<7.0",
+    "autodp>=0.2,<1.0",
+    "pytest>=8.0",
+]
+
+[project.scripts]
+fedfogids = "fedfogids.main:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["fedfogids*"]

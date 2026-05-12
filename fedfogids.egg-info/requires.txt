@@ -1,0 +1,11 @@
+numpy<2.0,>=1.26
+pandas<3.0,>=2.2
+scipy<2.0,>=1.13
+scikit-learn<2.0,>=1.5
+xgboost<3.0,>=2.1
+imbalanced-learn<1.0,>=0.12
+matplotlib<4.0,>=3.9
+seaborn<1.0,>=0.13
+pyyaml<7.0,>=6.0
+autodp<1.0,>=0.2
+pytest>=8.0
